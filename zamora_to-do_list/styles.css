@@ -1,0 +1,22 @@
+/* Basic layout */
+*{box-sizing:border-box;font-family:Segoe UI, Roboto, Arial, sans-serif}
+body{background:darkslategray;color:#222;display:flex;align-items:center;justify-content:center;height:100vh;margin:0}
+.container{width:100%;max-width:520px;background:whitesmoke;padding:24px;border-radius:8px;box-shadow:0 6px 20px rgba(16,24,40,.08)}
+h1{margin:0 0 16px 0;font-size:1.4rem;text-align:center}
+.input-row{display:flex;gap:8px;margin-bottom:16px}
+input#task-input{flex:1;padding:10px 12px;border:1px solid #d7dee9;border-radius:6px;font-size:1rem}
+button{padding:10px 14px;border:none;border-radius:6px;background:grey;color:#fff;font-weight:600;cursor:pointer}
+button:hover{filter:brightness(.95);transform:translateY(-1px)}
+button.secondary{background:#e6e9ef;color:#1f2937}
+button.secondary:hover{filter:brightness(.98)}
+ul{list-style:none;padding:0;margin:0}
+li{display:flex;align-items:center;justify-content:space-between;padding:10px 12px;border-radius:6px;border:1px solid #eef2f7;margin-bottom:8px;background:#fbfdff}
+.task-left{display:flex;align-items:center;gap:12px}
+.task-text{font-size:0.98rem}
+.completed .task-text{color:#8b95a6;text-decoration:line-through;opacity:.85}
+.controls{display:flex;gap:8px}
+.small-btn{padding:6px 8px;font-size:.9rem;border-radius:6px}
+.complete-btn{background:green;color:#fff}
+.complete-btn:hover{filter:brightness(.95)}
+.delete-btn{background:red;color:#fff}
+.delete-btn:hover{filter:brightness(.95)}
